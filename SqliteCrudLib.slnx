@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="SqliteCrudLib/SqliteCrudLib.csproj" />
+  <Project Path="Test/Test.csproj" Id="a6cc8ace-8e76-4c05-9667-1fe0d8491443" />
 </Solution>

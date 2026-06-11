@@ -13,7 +13,7 @@ namespace SqliteCrudLib.Infrastructure
     /// <summary>
     /// 反射缓存：储存实体的表名、列映射与主键信息
     /// </summary>
-    internal static class EntityMetaCache
+    public static class EntityMetaCache
     {
         private static readonly ConcurrentDictionary<Type, EntityMeta> Cache = new();
         public static EntityMeta Get<T>() => Get(typeof(T));
@@ -40,7 +40,7 @@ namespace SqliteCrudLib.Infrastructure
             });
         }
     }
-    internal class EntityMeta
+    public class EntityMeta
     {
         public string TableName { get; }
         public IReadOnlyList<ColumnMeta> Columns { get; }
@@ -52,7 +52,7 @@ namespace SqliteCrudLib.Infrastructure
             KeyColumn = keyColumn;
         }
     }
-    internal class ColumnMeta
+    public class ColumnMeta
     {
         public PropertyInfo Property { get; }
         public string ColumnName { get; }
